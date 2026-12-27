@@ -6,6 +6,9 @@ on:
 
 permissions:
   contents: write
+  issues: read
+  pull-requests: read
+  discussions: read
 
 concurrency: profile-cards
 
@@ -18,7 +21,7 @@ jobs:
       - uses: readme-tools/github-readme-stats-action@d82657a0e215a28ec48bfc9b3987999a279f93be
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&theme=radical
+          options: username=${{ github.repository_owner }}&show_icons=true&theme=radical&include_all_commits=true
           path: assets/stats/github-stats.svg
       - uses: readme-tools/github-readme-stats-action@d82657a0e215a28ec48bfc9b3987999a279f93be
         with:
