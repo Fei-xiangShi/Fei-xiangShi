@@ -20,7 +20,7 @@
 
 Counting since December 16, 2023.
 
-![Profile views](https://fei-xiangshi-profile-counter.595834560.workers.dev/views.svg?theme=neko)
+![Profile views](https://fei-xiangshi-profile-counter.595834560.workers.dev/views.svg?theme=booru-lewd)
 
 ---
 
