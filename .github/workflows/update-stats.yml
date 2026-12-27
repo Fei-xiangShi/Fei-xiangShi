@@ -18,7 +18,7 @@ jobs:
       - uses: readme-tools/github-readme-stats-action@d82657a0e215a28ec48bfc9b3987999a279f93be
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&theme=radical&include_all_commits=true
+          options: username=${{ github.repository_owner }}&show_icons=true&theme=radical
           path: assets/stats/github-stats.svg
       - uses: readme-tools/github-readme-stats-action@d82657a0e215a28ec48bfc9b3987999a279f93be
         with:
@@ -29,7 +29,11 @@ jobs:
         run: |
           for card in assets/stats/{github-stats,top-langs}.svg; do
             grep -q '<svg' "$card"
-            if grep -qi 'something went wrong' "$card"; then exit 1; fi
+            if grep -qi 'something went wrong' "$card"; then
+              echo "Invalid card: $card"
+              grep -A 10 -i 'something went wrong' "$card"
+              exit 1
+            fi
           done
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
