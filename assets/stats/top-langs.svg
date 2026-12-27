@@ -4,7 +4,7 @@
 <text x="24" y="34" font-size="19" fill="#fe428e">Most Used Languages</text>
 <circle cx="29" cy="60" r="4" fill="#f8d847"/>
 <text x="45" y="65" fill="#a9fef7">Rust</text>
-<text x="394" y="65" text-anchor="end" fill="#fff">44.1%</text>
+<text x="394" y="65" text-anchor="end" fill="#fff">44.0%</text>
 <circle cx="29" cy="88" r="4" fill="#f8d847"/>
 <text x="45" y="93" fill="#a9fef7">Kotlin</text>
 <text x="394" y="93" text-anchor="end" fill="#fff">29.4%</text>
