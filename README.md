@@ -18,7 +18,7 @@
 
 ### Profile Views
 
-![Profile views](https://fei-xiangshi-profile-counter.595834560.workers.dev/views.svg)
+![Profile views](https://fei-xiangshi-profile-counter.595834560.workers.dev/views.svg?theme=neko)
 
 ---
 
