@@ -3,7 +3,7 @@
 <g font-family="Verdana, sans-serif" font-weight="600" font-size="14">
 <text x="24" y="34" font-size="19" fill="#fe428e">Most Used Languages</text>
 <rect x="146" y="56" width="182" height="9" rx="4.5" fill="#302b43"/>
-<rect x="146" y="56" width="80.29" height="9" rx="4.5" fill="#dea584"/>
+<rect x="146" y="56" width="80.28" height="9" rx="4.5" fill="#dea584"/>
 <circle cx="29" cy="60" r="4" fill="#dea584"/>
 <text x="45" y="65" fill="#a9fef7">Rust</text>
 <text x="394" y="65" text-anchor="end" fill="#fff">44.1%</text>
