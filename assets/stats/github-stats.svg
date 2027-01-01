@@ -3,14 +3,14 @@
 <g font-family="Verdana, sans-serif" font-weight="600" font-size="14">
 <text x="24" y="34" font-size="19" fill="#fe428e">GitHub Stats</text>
 <circle cx="339" cy="111" r="49" fill="none" stroke="#48203f" stroke-width="7"/>
-<circle cx="339" cy="111" r="49" fill="none" stroke="#fe428e" stroke-width="7" stroke-linecap="round" stroke-dasharray="132.04 307.88" transform="rotate(-90 339 111)"/>
+<circle cx="339" cy="111" r="49" fill="none" stroke="#fe428e" stroke-width="7" stroke-linecap="round" stroke-dasharray="132.33 307.88" transform="rotate(-90 339 111)"/>
 <text x="339" y="122" text-anchor="middle" font-size="32" fill="#a9fef7">B</text>
 <circle cx="29" cy="60" r="4" fill="#f8d847"/>
 <text x="45" y="65" fill="#a9fef7">Stars earned</text>
 <text x="249" y="65" text-anchor="end" fill="#fff">69</text>
 <circle cx="29" cy="88" r="4" fill="#f8d847"/>
 <text x="45" y="93" fill="#a9fef7">Total commits</text>
-<text x="249" y="93" text-anchor="end" fill="#fff">1030</text>
+<text x="249" y="93" text-anchor="end" fill="#fff">1047</text>
 <circle cx="29" cy="116" r="4" fill="#f8d847"/>
 <text x="45" y="121" fill="#a9fef7">Pull requests</text>
 <text x="249" y="121" text-anchor="end" fill="#fff">23</text>
